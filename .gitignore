@@ -1,0 +1,28 @@
+# Secrets
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache/compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local vector database / generated data
+chroma_db/
+
+# Tooling / test caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
